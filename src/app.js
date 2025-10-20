@@ -1,11 +1,23 @@
-import "bootstrap";
-import "./style.css";
+let pronoun = ['the', 'our'];
+let adj = ['great', 'big'];
+let noun = ['jogger', 'racoon'];
+let domain = ['com', 'es','net']
 
 
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
+function generarF(){
+  let array = [];
+  for (let p of pronoun) {
+    for (let a of adj) {
+      for (let n of noun) {
+        for (let z of domain) {
+          
+          
+          console.log(`${p}${a}${n}.${z}`);
+        }
+      }
+    }
+  }
+}
 
-window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
-};
+const boton = document.getElementById("miBoton");
+boton.addEventListener("click",generarF);
